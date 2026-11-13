@@ -223,3 +223,154 @@
 //}
 
 #endregion
+
+//6)Massivin ədədi ortasını hesabla
+#region
+Console.Write("Massivdeki ededlerin sayini daxil edin : ");
+int num = int.Parse(Console.ReadLine());
+int[] arr = new int[num];
+for (int i = 0; i < num; i++)
+{
+    Console.Write("Ededi daxil edin : ");
+    int n = int.Parse(Console.ReadLine());
+    arr[i] = n;
+}
+
+//void varianti
+
+void PrintAverage(int[] array)
+{
+    int sum = 0;
+    foreach (int i in array)
+    {
+        sum += i;
+    }
+    Console.WriteLine((double)sum / array.Length);
+
+}
+PrintAverage(arr);
+
+////return varianti
+
+//double CalculateAverage(int[] array)
+//{
+//    int sum = 0;
+//    foreach (int i in array)
+//    {
+//        sum += i;
+//    }
+//    return sum/num;
+//}
+
+//double result = CalculateAverage(arr);
+//Console.WriteLine(result);
+
+#endregion
+
+//7)Mənfi ədədləri sıfırla əvəz et
+#region
+//Console.Write("Massivdeki ededlerin sayini daxil edin : ");
+//int num = int.Parse(Console.ReadLine());
+//int[] arr = new int[num];
+//for (int i = 0; i < num; i++)
+//{
+//    Console.Write("Ededi daxil edin : ");
+//    int n = int.Parse(Console.ReadLine());
+//    arr[i] = n;
+//}
+
+////void varianti
+
+//void PrintWithNegativesReplaced(int[]array)
+//{
+//    for (int i = 0;i < array.Length;i++)
+//        if (array[i] < 0)
+//        {
+//            arr[i] = 0;
+//        }
+//    foreach (int n in array)
+//    {
+//        Console.WriteLine(n + " ");
+//    }
+//}
+
+//PrintWithNegativesReplaced(arr);
+
+////return varianti
+
+//int[] ReplaceNegativesWithZero(int[] array)
+//{
+//    for (int i = 0; i < array.Length; i++)
+//        if (array[i] < 0)
+//        {
+//            arr[i] = 0;
+//        }
+//    return array;
+//}
+//var result = ReplaceNegativesWithZero(arr);
+//foreach (int i in result)
+//{
+//    Console.Write(i + " ");
+//}
+#endregion
+
+//8)Gündəlik temperatur fərqlərini hesabla
+#region
+
+//Console.Write("Massivdeki ededlerin sayini daxil edin (en az 2 eded) : ");
+//int num = int.Parse(Console.ReadLine());
+//int[] arr = new int[num];
+//for (int i = 0; i < num; i++)
+//{
+//    Console.Write("Ededi daxil edin : ");
+//    int n = int.Parse(Console.ReadLine());
+//    arr[i] = n;
+//}
+
+////void varianti
+
+//void PrintTemperatureChanges(int[] array)
+//{
+//    int[] newArray = new int[array.Length-1];
+//    for (int i = 0;i < newArray.Length;i++)
+//    {
+//        newArray[i] = array[i + 1] - array[i];
+
+//    }
+//    foreach (int item in newArray)
+//    {
+//        Console.Write(item + " ");
+//    }
+//}
+
+
+//PrintTemperatureChanges(arr);
+
+
+//int[] GetTemperatureChanges(int[] array)
+//{
+//    int[] newArray = new int[array.Length - 1];
+//    for (int i = 0; i < newArray.Length; i++)
+//    {
+//        newArray[i] = array[i + 1] - array[i];
+
+//    }
+//    return newArray;
+//}
+
+//var result = GetTemperatureChanges(arr);
+
+//foreach (int i in result)
+//{
+//    Console.Write(i + " ");
+//}
+
+
+
+
+
+
+
+
+
+#endregion
